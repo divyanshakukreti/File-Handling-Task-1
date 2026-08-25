@@ -1,0 +1,9 @@
+Hello , This is Divyansha Kukreti.
+User ID = BS/REG/126286.
+This is my first task as an intern in AlfidoTech.
+In this task , I have to :
+1. Read and write files (txt)
+2. Automate file operations (Rename , move , delete ).
+3. Use try-except for error handling.
+4. Explain code logic in comments.
+This is written in file through file operation .This is written in file through file operation .This is written in file through file operation .This is written in file through file operation .
